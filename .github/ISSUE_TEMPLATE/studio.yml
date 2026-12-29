@@ -1,0 +1,32 @@
+name: "Studio · Paid upgrade / 付费升级咨询"
+description: "Ask about a Studio feature. No order or payment. 咨询付费版功能，无需付款。"
+title: "[Studio] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell me what you'd use. I'll reply here on GitHub. You can use English or Chinese.
+        **This post is public.** Leave out contact details, photos, real paths, reports and payment information.
+
+        请选择你最需要的功能，我会在 GitHub 回复。可用中文或英文。
+        **内容公开可见。** 无需留下联系方式，请勿附上照片、真实路径、报告或付款资料。
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Which feature matters most? / 最需要哪项功能？"
+      options:
+        - "Compare up to four saved drive indexes / 最多四份硬盘清单对比"
+        - "Find gaps and pack files for each drive / 逐盘查缺和打包"
+        - "Recheck using a saved report / 复用历史报告"
+        - "Index directly on a NAS / 在 NAS 上生成清单"
+        - "Verify a copied ZIP / 复验复制后的 ZIP"
+        - "Other or unsure / 其他或暂不确定"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: "Optional question or use case / 使用场景或想咨询的问题（可选）"
+      placeholder: "I rotate two USB drives and want to check both. / 我有两块轮换使用的移动硬盘，想一次核对。"
+    validations:
+      required: false

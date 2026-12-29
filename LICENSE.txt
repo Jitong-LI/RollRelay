@@ -1,0 +1,22 @@
+RollRelay 1.0 · Personal license
+
+The Free edition may be used for your own photo libraries. The Studio download
+grants one purchaser use of this version on their own computers and storage
+devices for their own or their household's libraries, including a personal NAS.
+The original creator retains all other rights in the original application.
+Do not redistribute, resell or sublicense the software. Your own data, reports,
+and exported media remain yours. Third-party components retain their own
+licenses, reproduced below or in the distribution's THIRD-PARTY.txt file.
+
+Use the software as an aid. A match describes the selected files or snapshots.
+Keep independent backups. Never use a report as the sole reason to delete data.
+No subscription or activation required. For help or Studio inquiries, visit
+https://github.com/Jitong-LI/RollRelay/issues. Posts are public. Keep personal
+files, reports and contact details private.
+
+个人许可
+免费版可用于自己的图库。Studio 购买者可在自己的电脑、硬盘及个人 NAS 上
+使用此版本，处理本人和家庭图库。请勿分发、转售或转授软件。您拥有自己的
+文件与报告。第三方组件适用各自的许可。请保留独立备份，不要单凭核对结果
+删除原件。无需订阅或激活。如需帮助或咨询 Studio，可通过上面的 GitHub
+Issues 联系作者。帖子公开可见，请勿附上个人文件、报告或联系方式。

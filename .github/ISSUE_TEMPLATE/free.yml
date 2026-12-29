@@ -1,0 +1,21 @@
+name: "Free · Help / 免费版反馈"
+description: "Report a bug or ask for help using the sample. 反馈免费版问题或使用疑问。"
+title: "[Free] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This post is public. Use sample data. Please leave out personal files, paths, screenshots of real data, reports and contact details.
+        帖子公开可见，请使用示例数据。请勿附上个人文件、路径、真实数据截图、报告或联系方式。
+  - type: input
+    id: setup
+    attributes:
+      label: "App version, browser and OS / 软件版本、浏览器及系统"
+      placeholder: "RollRelay 1.0.0, Chrome 159, macOS"
+  - type: textarea
+    id: details
+    attributes:
+      label: "What happened or what do you need help with? / 遇到了什么问题？"
+      description: "If possible, add steps using the built-in sample. 如方便，请使用内置示例说明复现步骤。"
+    validations:
+      required: true
